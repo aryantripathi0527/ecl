@@ -131,6 +131,6 @@ MIT
 If you use ECL Suite in your research, please cite:
 
 ```
-Jain, A. (2026). ECL Suite: An Open-Source Pipeline for Automated
+Aryan Tripathi (2026). ECL Suite: An Open-Source Pipeline for Automated
 Smartphone Electrochemiluminescence Quantification. GitHub.
 ```
